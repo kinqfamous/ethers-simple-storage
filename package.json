@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "ethers": "^6.16.0",
+    "fs-extra": "^11.3.3",
+    "solc": "^0.8.33"
+  },
+  "scripts": {
+    "compile": "yarn solcjs --bin --abi --include-path node_modules/ --base-path . -o . simpleStorage.sol"
+  },
+  "devDependencies": {
+    "hardhat": "^3.1.5"
+  },
+  "type": "module"
+}
